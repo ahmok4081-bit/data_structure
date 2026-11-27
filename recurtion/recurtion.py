@@ -12,7 +12,7 @@ def walk(steps):
     #base case
     if steps == 0 :
         return 
-    #recurtion
+    #recursive The part where the function calls itself with a smaller or simpler problem.
     walk(steps - 1 )
     print(f"You take step {steps}")
 walk(5)
@@ -27,3 +27,11 @@ def walk(steps):
     walk(steps - 1)
 
 walk(5)
+
+#factorial
+def factorial(x):
+    if x == 1:
+        return 1
+    else:
+        return x ** factorial(x - 1)
+print(factorial(10))

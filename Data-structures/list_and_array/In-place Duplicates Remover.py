@@ -1,0 +1,1 @@
+def remove_duplicated_sorted(nums: list[list]) -> int †
