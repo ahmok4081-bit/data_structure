@@ -10,24 +10,24 @@
     
 # countdown(10)
 #countup 
-def countup(up):
-    #base case
-    if up == 10:
-        return
-    #recursive case
+# def countup(up):
+#     #base case
+#     if up == 10:
+#         return
+#     #recursive case
     
-    countup(up + 1)
-    print(up)
-countup(1)
+#     countup(up + 1)
+#     print(up)
+# countup(1)
 #Exercise 3: Sum of numbers
 #Write a recursive function that calculates the sum of all integers from 1 to n.
-# def sum(number):
-#     #base case
-#     if number <= 0:
-#         return 0
-#     # recursive
-#     return number + sum(number - 1)
-# print(sum(10))
+def sum(number):
+    #base case
+    if number <= 0:
+        return 0
+    # recursive
+    return number + sum(number - 1)
+print(sum(10))
 #Write a recursive function that calculates the sum of all integers from 1 to n.
 # def factorial(fac):
 #     #bese case
