@@ -5,8 +5,25 @@
 
 # #invoke the function
 # walk(100)
-#resurtion
+#recursion = a function that calls itself from within helps to visualize a complex problem into basic steps, 
+# which can be solvedimore easily iteratively or recursively
+#resursive
 def walk(steps):
-    print(f"You take step {steps}")
+    #base case
+    if steps == 0 :
+        return 
+    #recurtion
     walk(steps - 1 )
-walk(100)
+    print(f"You take step {steps}")
+walk(5)
+
+
+#out put go up or down
+def walk(steps):
+    if steps == 0:
+        return
+
+    print(f"You take step {steps}")
+    walk(steps - 1)
+
+walk(5)
